@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+clips/
+*_work/
+*.wav
+.DS_Store
